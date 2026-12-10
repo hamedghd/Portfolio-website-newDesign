@@ -1,123 +1,79 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MyFlix, a movie app</title>
-  <link rel="shortcut icon" href="img/favicon-32x32.png">
-  <link rel="stylesheet" type="text/css"
-    href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.0/normalize.min.css">
+  <title>MyFlix – Hamed Gharibdoost</title>
+  <meta name="description" content="A full-stack movie app: React client and REST API (MERN).">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" href="img/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
-  <!-- <link rel="stylesheet" type="text/css" href="css/style.production.css"> -->
-  <link rel="stylesheet" type="text/css" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#content">Skip to content</a>
   <header class="page-header">
-    <a href="index.html" class="page-header__item"><img src="img/Hamed-logo.svg" alt="logo"></a>
-    <nav class="main-navigation page-header__item">
-      <ul role="menubar" class="navigation-list">
-        <li role="presentation">
-          <a href="index.html" role="menuitem" class="navigation-list__item">Home</a>
-        </li>
-        <li role="presentation">
-          <a href="work.html" role="menuitem" class="navigation-list__item">Work</a>
-        </li>
-        <li role="presentation">
-          <a href="about.html" role="menuitem" class="navigation-list__item">About me</a>
-        </li>
-        <li role="presentation">
-          <a href="contact.html" role="menuitem" class="navigation-list__item">Contact</a>
-        </li>
-        <li role="presentation">
-          <a href="files/Gharibdoost_Resume.pdf" target="_blank" role="menuitem"
-            class="resume navigation-list__item">Resume</a>
-        </li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <div class="myflix">
-      <h1>MyFlix</h1>
-      <img src="img/myflix-screen1.JPG" class="screen" alt="myflix-project-image">
-      <h2>About:</h2>
-      <p>
-        MyFlix is a movie application which displays information about movies like description, Genre,
-        Director and etc. The project is divided in two parts: A front-end side called myFlix-Client and
-        a server side named Movie-API.
-
-        Users are enabled to register, update their information and create
-        a list of favourite movies. MyFlix-Client is completed using React. It is based on its existing
-        server side application. Movie-API is created to provide users information about different movies.
-        This is a REST API that is built using JavaScript, Node.js, Express, and MongoDB.
-      </p>
-      <h2>Goals:</h2>
-      <p>
-        The server-side component of the myFlix app, provides users with access to information about different
-        movies. Users will be able to sign up, update their user information, and create a list of favorite movies.
-        The client-side of the program is created using React, based on its server-side code.
-      </p>
-      <img src="img/myflix-screen2.JPG" class="screen" alt="myflix-project-image">
-      <h2>Features:</h2>
-      <div>
-        server-side:
-        <ul>
-          <li>Returns a list of movies</li>
-          <li>Returns information about movies, genre, director</li>
-          <li>New user are able to register, deregister, uppdate their info and create a list of favourite movies</li>
+    <div class="page-header__inner">
+      <a href="index.html" class="logo" aria-label="Hamed Gharibdoost – Home"><img src="img/Hamed-logo.svg" alt="" height="44"></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-navigation" class="main-navigation" aria-label="Main">
+        <ul class="navigation-list">
+          <li><a href="index.html">Home</a></li><li><a href="work.html" aria-current="page">Work</a></li><li><a href="about.html">About me</a></li><li><a href="contact.html">Contact</a></li>
+          <li><a href="files/Gharibdoost_Resume.pdf" target="_blank" rel="noopener" class="resume">Resume</a></li>
         </ul>
-        Client-side
-        <ul>
-          <li>Displays a list of movies in main view</li>
-          <li>Filtering the movies in the list and selecting a movie for more details</li>
-          <li>Includes single movie view, genre view and director view to provide information</li>
-          <li>Has a login view and register view</li>
-          <li>Includes a profile view to update the user info and display and edit the list of favourite movies</li>
-        </ul>
-      </div>
-      <h2>
-        Technologies:
-      </h2>
-      <div>
-        The following technologies are used:
-        <ul>
-          <li>MongoDB</li>
-          <li>Express</li>
-          <li>React</li>
-          <li>Node.js</li>
-          <li>React Redux</li>
-          <li>React Bootstrap</li>
-          <li>Parcel</li>
-          <li>Babel</li>
-        </ul>
-      </div>
-      <h2>Links</h2>
-      <ul>
-        <li>Github: <a href="https://github.com/hamedghd/Movie_API" target="_blank">Movie-API</li>
-        <li>Github: <a href="https://github.com/hamedghd/myFlix-client" target="_blank">MyFlix-client</li>
-        <li><a href="https://myflix-movieapi.netlify.app/" target="_blank">Online</a></li>
-      </ul>
-      <br>
-      <br>
-      <br>
-      <br>
+      </nav>
     </div>
+  </header>
+  <main id="content" class="">
+    <article class="project">
+      <a href="work.html" class="back-link">← All projects</a>
+      <h1>MyFlix</h1>
+      <img src="img/myflix-screen1.JPG" class="screen" alt="MyFlix movie list screenshot" width="1400" height="492">
+      <h2>About</h2>
+      <p>MyFlix is a movie application which displays information about movies like description, genre and director. The project is divided into two parts: a front-end called myFlix-Client and a server side named Movie-API.</p>
+      <p>Users can register, update their information and create a list of favourite movies. MyFlix-Client is built with React on top of the existing server-side application. Movie-API is a REST API built with JavaScript, Node.js, Express and MongoDB.</p>
+      <h2>Goals</h2>
+      <p>The server-side component provides access to information about different movies. The client side, built with React, lets users sign up, update their user information and manage a list of favourite movies.</p>
+      <img src="img/myflix-screen2.JPG" class="screen" alt="MyFlix movie details screenshot" width="1400" height="431">
+      <h2>Features</h2>
+      <h3>Server side</h3>
+      <ul><li>Returns a list of movies</li><li>Returns information about movies, genres and directors</li><li>New users can register, deregister, update their info and create a list of favourite movies</li></ul>
+      <h3>Client side</h3>
+      <ul><li>Displays a list of movies in the main view</li><li>Filtering the movies and selecting a movie for more details</li><li>Single movie view, genre view and director view</li><li>Login view and register view</li><li>Profile view to update user info and edit the list of favourite movies</li></ul>
+      <h2>Technologies</h2>
+      <ul class="tags"><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li><li>React Redux</li><li>React Bootstrap</li><li>Parcel</li><li>Babel</li></ul>
+      <h2>Links</h2><ul><li><a href="https://github.com/hamedghd/Movie_API" target="_blank" rel="noopener">GitHub: Movie-API</a></li><li><a href="https://github.com/hamedghd/myFlix-client" target="_blank" rel="noopener">GitHub: MyFlix-client</a></li><li><a href="https://myflix-movieapi.netlify.app/" target="_blank" rel="noopener">Live demo</a></li></ul>
+    </article>
   </main>
   <footer class="page-footer">
     <p>Find me on</p>
     <div class="social-media">
-      <a href="https://github.com/hamedghd" target="_blank"><img src="img/github-white.svg" class="github"
-          alt="Github"></a>
-      <a href="https://www.linkedin.com/in/hamed-gharibdoost/" target="_blank"><img src="img/linkedin-circle-white.svg"
-          class="linkedin" alt="LinkedIn"></a>
-      <a href="https://twitter.com/Gharibd8st" target="_blank"><img src="img/twitter_icon.svg" class="twitter"
-          alt="twitter"></a>
-      <a href="https://medium.com/@h.gharibdoost" target="_blank"><img src="img/medium-white-icon.svg" class="medium"
-          alt="medium"></a>
+      <a href="https://github.com/hamedghd" target="_blank" rel="noopener"><img src="img/github-white.svg" alt="GitHub"></a>
+      <a href="https://www.linkedin.com/in/hamed-gharibdoost/" target="_blank" rel="noopener"><img src="img/linkedin-circle-white.svg" alt="LinkedIn"></a>
+      <a href="https://twitter.com/Gharibd8st" target="_blank" rel="noopener"><img src="img/twitter_icon.svg" alt="Twitter"></a>
+      <a href="https://medium.com/@h.gharibdoost" target="_blank" rel="noopener"><img src="img/medium-white-icon.svg" alt="Medium"></a>
     </div>
   </footer>
-  <script src="js/tota11y.min.js"></script>
+  <script>
+(function () {
+  var btn = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-navigation');
+  if (!btn || !nav) return;
+  function setOpen(open) {
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    if (open) { nav.classList.add('is-open'); } else { nav.classList.remove('is-open'); }
+  }
+  btn.addEventListener('click', function () {
+    setOpen(btn.getAttribute('aria-expanded') !== 'true');
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth >= 900) setOpen(false); });
+})();
+</script>
 </body>
-
 </html>

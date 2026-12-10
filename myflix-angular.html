@@ -1,97 +1,72 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MyFlix-Angular</title>
-  <link rel="shortcut icon" href="img/favicon-32x32.png">
-  <link rel="stylesheet" type="text/css"
-    href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.0/normalize.min.css">
+  <title>MyFlix, Angular client – Hamed Gharibdoost</title>
+  <meta name="description" content="An Angular front-end for the MyFlix movie REST API.">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" href="img/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
-  <!-- <link rel="stylesheet" type="text/css" href="css/style.production.css"> -->
-  <link rel="stylesheet" type="text/css" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#content">Skip to content</a>
   <header class="page-header">
-    <a href="index.html" class="page-header__item"><img src="img/Hamed-logo.svg" alt="logo"></a>
-    <nav class="main-navigation page-header__item">
-      <ul role="menubar" class="navigation-list">
-        <li role="presentation">
-          <a href="index.html" role="menuitem" class="navigation-list__item">Home</a>
-        </li>
-        <li role="presentation">
-          <a href="work.html" role="menuitem" class="navigation-list__item">Work</a>
-        </li>
-        <li role="presentation">
-          <a href="about.html" role="menuitem" class="navigation-list__item">About me</a>
-        </li>
-        <li role="presentation">
-          <a href="contact.html" role="menuitem" class="navigation-list__item">Contact</a>
-        </li>
-        <li role="presentation">
-          <a href="files/Gharibdoost_Resume.pdf" target="_blank" role="menuitem"
-            class="resume navigation-list__item">Resume</a>
-        </li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <div class="meet">
-      <h1>MyFlix-Angular</h1>
-      <img src="img/myflix-angular-screen1.PNG" class="screen" alt="chitchat-project-image">
-      <h2>About:</h2>
-      <p>
-        This is a front-end side that is bult using Angular for a movie application call myFlix. This is based on an
-        existing REST API which is named movie-API.
-      </p>
-      <h2>Key Features</h2>
-      <div>
-        <ul>
-          <li>A welcome page is created as a start page which navigates users to a login or a register dialog.</li>
-          <li>After successfully log in, user redirects to the '/movies' endpoint which displays the list of movies.
-          </li>
-          <li>Users are able to click in a movie card on the designed buttons and view more details about the movie,
-            genre and director.</li>
-          <li>users are also able to add each movie to their favorite movies list. </li>
-          <li>users can navigate to the '/profile' endpoint and edit their user information or delete their account.
-            They can also view their list of favorite movies and remove each movie by clicking on a specific button from
-            the list.</li>
+    <div class="page-header__inner">
+      <a href="index.html" class="logo" aria-label="Hamed Gharibdoost – Home"><img src="img/Hamed-logo.svg" alt="" height="44"></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-navigation" class="main-navigation" aria-label="Main">
+        <ul class="navigation-list">
+          <li><a href="index.html">Home</a></li><li><a href="work.html" aria-current="page">Work</a></li><li><a href="about.html">About me</a></li><li><a href="contact.html">Contact</a></li>
+          <li><a href="files/Gharibdoost_Resume.pdf" target="_blank" rel="noopener" class="resume">Resume</a></li>
         </ul>
-      </div>
-      <h2>Technologies</h2>
-      <ul>
-        <li>Angular</li>
-        <li>TypeScript</li>
-      </ul>
-      <h2>Links</h2>
-      <ul>
-        <li>Github: <a href="https://github.com/hamedghd/myFlix-Angular-client" target="_blank">MyFlix-Angular-client
-        </li>
-        <li><a href="https://hamedghd.github.io/myFlix-Angular-client/movies" target="_blank">Online</li>
-      </ul>
-      <br>
-      <br>
-      <br>
-      <br>
+      </nav>
     </div>
-
+  </header>
+  <main id="content" class="">
+    <article class="project">
+      <a href="work.html" class="back-link">← All projects</a>
+      <h1>MyFlix, Angular client</h1>
+      <img src="img/myflix-angular-screen1.PNG" class="screen" alt="MyFlix Angular client screenshot" width="1400" height="646">
+      <h2>About</h2>
+      <p>This is a front-end built with Angular for the movie application myFlix. It is based on an existing REST API named movie-API.</p>
+      <h2>Key features</h2>
+      <ul><li>A welcome page navigates users to a login or register dialog</li><li>After logging in, users are redirected to the '/movies' endpoint, which lists the movies</li><li>Movie cards have buttons to view details about the movie, genre and director</li><li>Users can add movies to their list of favourites</li><li>On '/profile' users can edit their information or delete their account, and view or remove favourite movies</li></ul>
+      <h2>Technologies</h2>
+      <ul class="tags"><li>Angular</li><li>TypeScript</li></ul>
+      <h2>Links</h2><ul><li><a href="https://github.com/hamedghd/myFlix-Angular-client" target="_blank" rel="noopener">GitHub: MyFlix-Angular-client</a></li><li><a href="https://hamedghd.github.io/myFlix-Angular-client/movies" target="_blank" rel="noopener">Live demo</a></li></ul>
+    </article>
   </main>
   <footer class="page-footer">
     <p>Find me on</p>
     <div class="social-media">
-      <a href="https://github.com/hamedghd" target="_blank"><img src="img/github-white.svg" class="github"
-          alt="Github"></a>
-      <a href="https://www.linkedin.com/in/hamed-gharibdoost/" target="_blank"><img src="img/linkedin-circle-white.svg"
-          class="linkedin" alt="LinkedIn"></a>
-      <a href="https://twitter.com/Gharibd8st" target="_blank"><img src="img/twitter_icon.svg" class="twitter"
-          alt="twitter"></a>
-      <a href="https://medium.com/@h.gharibdoost" target="_blank"><img src="img/medium-white-icon.svg" class="medium"
-          alt="medium"></a>
+      <a href="https://github.com/hamedghd" target="_blank" rel="noopener"><img src="img/github-white.svg" alt="GitHub"></a>
+      <a href="https://www.linkedin.com/in/hamed-gharibdoost/" target="_blank" rel="noopener"><img src="img/linkedin-circle-white.svg" alt="LinkedIn"></a>
+      <a href="https://twitter.com/Gharibd8st" target="_blank" rel="noopener"><img src="img/twitter_icon.svg" alt="Twitter"></a>
+      <a href="https://medium.com/@h.gharibdoost" target="_blank" rel="noopener"><img src="img/medium-white-icon.svg" alt="Medium"></a>
     </div>
   </footer>
-  <script src="js/tota11y.min.js"></script>
+  <script>
+(function () {
+  var btn = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-navigation');
+  if (!btn || !nav) return;
+  function setOpen(open) {
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    if (open) { nav.classList.add('is-open'); } else { nav.classList.remove('is-open'); }
+  }
+  btn.addEventListener('click', function () {
+    setOpen(btn.getAttribute('aria-expanded') !== 'true');
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth >= 900) setOpen(false); });
+})();
+</script>
 </body>
-
 </html>

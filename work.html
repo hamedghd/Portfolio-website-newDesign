@@ -1,113 +1,93 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects</title>
-  <link rel="shortcut icon" href="img/favicon-32x32.png">
-  <link rel="stylesheet" type="text/css"
-    href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.0/normalize.min.css">
+  <title>Projects – Hamed Gharibdoost</title>
+  <meta name="description" content="Selected web and mobile projects by Hamed Gharibdoost.">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" href="img/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
-  <!-- <link rel="stylesheet" type="text/css" href="css/style.production.css"> -->
-  <link rel="stylesheet" type="text/css" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#content">Skip to content</a>
   <header class="page-header">
-    <a href="index.html" class="page-header__item"><img src="img/Hamed-logo.svg" alt="logo"></a>
-    <nav class="main-navigation page-header__item">
-      <ul role="menubar" class="navigation-list">
-        <li role="presentation">
-          <a href="index.html" role="menuitem" class="navigation-list__item">Home</a>
-        </li>
-        <li role="presentation">
-          <a href="work.html" role="menuitem" class="navigation-list__item navigation-list__item--active">Work</a>
-        </li>
-        <li role="presentation">
-          <a href="about.html" role="menuitem" class="navigation-list__item">About me</a>
-        </li>
-        <li role="presentation">
-          <a href="contact.html" role="menuitem" class="navigation-list__item">Contact</a>
-        </li>
-        <li role="presentation">
-          <a href="files/Gharibdoost_Resume.pdf" target="_blank" role="menuitem"
-            class="resume navigation-list__item">Resume</a>
-        </li>
-      </ul>
-    </nav>
-  </header>
-  <!-- Main content -->
-  <section class=work>
-    <h1>What I have been working on:</h1>
-    <div class="grid">
-      <!-- Project: Pokedex -->
-      <div class="grid__item">
-        <img src="img/pokedex.png" alt="project-image" class="project-image">
-        <h2>A JavaScript App (Pokédex)</h2>
-        <p>
-          This is a simple web application built with HTML, CSS and JavaScript which uses an external public API.
-        </p>
-        <a href="pokedex.html" class="button">Read more</a>
-      </div>
-      <!-- Project: MyFlix -->
-      <div class="grid__item">
-        <img src="img/myflix.png" alt="project-image" class="project-image">
-        <h2>MyFlix, React client and REST API</h2>
-        <p>
-          MyFlix is a movie application which displays information about movies like description, genre, director and
-          etc.
-        </p>
-        <a href="myflix.html" class="button">Read more</a>
-      </div>
-      <!-- Project: Meet -->
-      <div class="grid__item">
-        <img src="img/meet.png" alt="project-image" class="project-image">
-        <h2>Meet app</h2>
-        <p>
-          This app is a progressive web app that uses the Google Calendar API to fetch upcoming events of Career Foundry
-          by city.
-        </p>
-        <a href="meet.html" class="button">Read more</a>
-      </div>
-      <!-- Project: Chit-Chat -->
-      <div class="grid__item">
-        <img src="img/chit-chat.png" alt="project-image" class="project-image">
-        <h2>Chit-Chat</h2>
-        <p>
-          Chit-chat is a chat application that is built using React Native for mobile devices.
-        </p>
-        <br>
-        <a href="chitchat.html" class="button">Read more</a>
-      </div>
-      <!-- Project: MyFlix, Angular client -->
-      <div class="grid__item">
-        <img src="img/myflix-angular.png" alt="project-image" class="project-image">
-        <h2>MyFlix, Angular client</h2>
-        <p>
-          This is another client-side application for the developed movie-API which is built using Angular.
-        </p>
-        <br>
-        <a href="myflix-angular.html" class="button">Read more</a>
-      </div>
+    <div class="page-header__inner">
+      <a href="index.html" class="logo" aria-label="Hamed Gharibdoost – Home"><img src="img/Hamed-logo.svg" alt="" height="44"></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-navigation" class="main-navigation" aria-label="Main">
+        <ul class="navigation-list">
+          <li><a href="index.html">Home</a></li><li><a href="work.html" aria-current="page">Work</a></li><li><a href="about.html">About me</a></li><li><a href="contact.html">Contact</a></li>
+          <li><a href="files/Gharibdoost_Resume.pdf" target="_blank" rel="noopener" class="resume">Resume</a></li>
+        </ul>
+      </nav>
     </div>
-  </section>
-  <br>
-  <br>
+  </header>
+  <main id="content" class="">
+    <h1>What I have been working on</h1>
+    <div class="grid">
+      <article class="grid__item">
+        <img src="img/pokedex.png" alt="" class="project-image" loading="lazy">
+        <h2>A JavaScript App (Pokédex)</h2>
+        <p>This is a simple web application built with HTML, CSS and JavaScript which uses an external public API.</p>
+        <a href="pokedex.html" class="button" aria-label="Read more about A JavaScript App (Pokédex)">Read more</a>
+      </article>
+      <article class="grid__item">
+        <img src="img/myflix.png" alt="" class="project-image" loading="lazy">
+        <h2>MyFlix, React client and REST API</h2>
+        <p>MyFlix is a movie application which displays information about movies like description, genre and director.</p>
+        <a href="myflix.html" class="button" aria-label="Read more about MyFlix, React client and REST API">Read more</a>
+      </article>
+      <article class="grid__item">
+        <img src="img/meet.png" alt="" class="project-image" loading="lazy">
+        <h2>Meet app</h2>
+        <p>A progressive web app that uses the Google Calendar API to fetch upcoming events of Career Foundry by city.</p>
+        <a href="meet.html" class="button" aria-label="Read more about Meet app">Read more</a>
+      </article>
+      <article class="grid__item">
+        <img src="img/chit-chat.png" alt="" class="project-image" loading="lazy">
+        <h2>Chit-Chat</h2>
+        <p>Chit-Chat is a chat application that is built using React Native for mobile devices.</p>
+        <a href="chitchat.html" class="button" aria-label="Read more about Chit-Chat">Read more</a>
+      </article>
+      <article class="grid__item">
+        <img src="img/myflix-angular.png" alt="" class="project-image" loading="lazy">
+        <h2>MyFlix, Angular client</h2>
+        <p>Another client-side application for the movie API, built using Angular.</p>
+        <a href="myflix-angular.html" class="button" aria-label="Read more about MyFlix, Angular client">Read more</a>
+      </article>
+    </div>
+  </main>
   <footer class="page-footer">
     <p>Find me on</p>
     <div class="social-media">
-      <a href="https://github.com/hamedghd" target="_blank"><img src="img/github-white.svg" class="github"
-          alt="Github"></a>
-      <a href="https://www.linkedin.com/in/hamed-gharibdoost/" target="_blank"><img src="img/linkedin-circle-white.svg"
-          class="linkedin" alt="LinkedIn"></a>
-      <a href="https://twitter.com/Gharibd8st" target="_blank"><img src="img/twitter_icon.svg" class="twitter"
-          alt="twitter"></a>
-      <a href="https://medium.com/@h.gharibdoost" target="_blank"><img src="img/medium-white-icon.svg" class="medium"
-          alt="medium"></a>
+      <a href="https://github.com/hamedghd" target="_blank" rel="noopener"><img src="img/github-white.svg" alt="GitHub"></a>
+      <a href="https://www.linkedin.com/in/hamed-gharibdoost/" target="_blank" rel="noopener"><img src="img/linkedin-circle-white.svg" alt="LinkedIn"></a>
+      <a href="https://twitter.com/Gharibd8st" target="_blank" rel="noopener"><img src="img/twitter_icon.svg" alt="Twitter"></a>
+      <a href="https://medium.com/@h.gharibdoost" target="_blank" rel="noopener"><img src="img/medium-white-icon.svg" alt="Medium"></a>
     </div>
   </footer>
-  <script src="js/tota11y.min.js"></script>
+  <script>
+(function () {
+  var btn = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-navigation');
+  if (!btn || !nav) return;
+  function setOpen(open) {
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    if (open) { nav.classList.add('is-open'); } else { nav.classList.remove('is-open'); }
+  }
+  btn.addEventListener('click', function () {
+    setOpen(btn.getAttribute('aria-expanded') !== 'true');
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth >= 900) setOpen(false); });
+})();
+</script>
 </body>
-
 </html>
